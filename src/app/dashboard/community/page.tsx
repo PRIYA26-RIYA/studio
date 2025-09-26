@@ -9,6 +9,9 @@ export default function CommunityPage() {
         <p className="text-muted-foreground">
           Connect with peers, get help, and study together.
         </p>
+        <p className="mt-4 text-sm text-muted-foreground max-w-4xl">
+            In the EduBuzz community, students can post their doubts, challenges, or difficulties related to studies. Experts, professionals, or senior students can reply with tips, explanations, and guidance to help them overcome those problems. This creates a supportive peer-learning environment where every doubt gets answered quickly.
+        </p>
       </div>
        <Tabs defaultValue="forum">
         <TabsList>
