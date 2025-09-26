@@ -11,7 +11,7 @@ import {
   SidebarMenuButton,
   SidebarFooter,
 } from '@/components/ui/sidebar';
-import { School, UserCircle, LogOut } from 'lucide-react';
+import { Flame } from 'lucide-react';
 import { navLinks } from './nav-links';
 import { Avatar, AvatarFallback, AvatarImage } from '@/components/ui/avatar';
 
@@ -23,7 +23,7 @@ export default function AppSidebar() {
       <SidebarHeader className="border-b">
         <div className="flex items-center gap-2 p-2">
           <div className="flex h-10 w-10 items-center justify-center rounded-lg bg-primary text-primary-foreground">
-            <School className="h-6 w-6" />
+            <Flame className="h-6 w-6" />
           </div>
           <span className="font-semibold text-lg">EduBuzz</span>
         </div>
