@@ -7,7 +7,7 @@ type NavLink = {
 };
 
 export const navLinks: NavLink[] = [
-  { href: '/dashboard', label: 'News Feed', icon: Newspaper },
+  { href: '/dashboard', label: 'Daily Updates', icon: Newspaper },
   { href: '/dashboard/repository', label: 'Repository', icon: FolderKanban },
   { href: '/dashboard/results', label: 'Results', icon: GraduationCap },
   { href: '/dashboard/calculator', label: 'GPA Calculator', icon: Calculator },
