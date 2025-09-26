@@ -71,3 +71,71 @@ export const mockTimetable: TimetableEntry[] = [
   { id: 't8', day: 'Friday', time: '09:00 - 10:30', course: 'ME205 Thermodynamics', location: 'Hall C' },
   { id: 't9', day: 'Friday', time: '14:00 - 15:30', course: 'HU101 Communication', location: 'Room 101' },
 ];
+
+type Author = {
+    name: string;
+    avatarUrl: string;
+};
+
+type Reply = {
+    id: string;
+    author: Author;
+    content: string;
+    timestamp: string;
+};
+
+export type ForumPost = {
+  id: string;
+  title: string;
+  author: Author;
+  timestamp: string;
+  category: string;
+  content: string;
+  upvotes: number;
+  replies: Reply[];
+  lastActivity: {
+      author: string;
+      timestamp: string;
+  }
+};
+
+export const mockForumPosts: ForumPost[] = [
+    {
+        id: '1',
+        title: 'Difficulty with pointer arithmetic in C++',
+        author: { name: 'Alice', avatarUrl: 'https://picsum.photos/seed/alice/40/40' },
+        timestamp: '2 days ago',
+        category: 'CS101',
+        content: "I'm having trouble understanding how pointer arithmetic works in C++, especially with arrays. Can someone explain it with a simple example?",
+        upvotes: 15,
+        replies: [
+            { id: 'r1', author: { name: 'Bob', avatarUrl: 'https://picsum.photos/seed/bob/40/40' }, content: "Sure! Think of an array as a contiguous block of memory. When you add 1 to a pointer, it moves to the next element's address, not just by one byte.", timestamp: '2 days ago'},
+            { id: 'r2', author: { name: 'Charlie', avatarUrl: 'https://picsum.photos/seed/charlie/40/40' }, content: "Bob's right. `ptr + 1` actually means `ptr + sizeof(*ptr)`. The compiler handles the size of the data type automatically.", timestamp: '1 day ago'}
+        ],
+        lastActivity: { author: 'Charlie', timestamp: '1 day ago'}
+    },
+    {
+        id: '2',
+        title: 'Best resources for learning Linear Algebra?',
+        author: { name: 'David', avatarUrl: 'https://picsum.photos/seed/david/40/40' },
+        timestamp: '5 days ago',
+        category: 'MA201',
+        content: 'I want to get a head start on Linear Algebra. Any recommendations for online courses or textbooks that are easy to follow?',
+        upvotes: 22,
+        replies: [],
+        lastActivity: { author: 'David', timestamp: '5 days ago' }
+    },
+     {
+        id: '3',
+        title: 'Where can I find the schedule for the upcoming tech fest?',
+        author: { name: 'Eve', avatarUrl: 'https://picsum.photos/seed/eve/40/40' },
+        timestamp: '3 hours ago',
+        category: 'General',
+        content: "I heard there's a tech fest next month. Has the schedule been released yet?",
+        upvotes: 5,
+        replies: [
+             { id: 'r3', author: { name: 'Frank', avatarUrl: 'https://picsum.photos/seed/frank/40/40' }, content: "Check the university's main website under the 'Events' section. It should be there.", timestamp: '2 hours ago'}
+        ],
+        lastActivity: { author: 'Frank', timestamp: '2 hours ago' }
+    }
+];
