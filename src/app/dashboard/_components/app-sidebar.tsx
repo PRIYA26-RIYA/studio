@@ -25,7 +25,7 @@ export default function AppSidebar() {
           <div className="flex h-10 w-10 items-center justify-center rounded-lg bg-primary text-primary-foreground">
             <School className="h-6 w-6" />
           </div>
-          <span className="font-semibold text-lg">CampusConnect</span>
+          <span className="font-semibold text-lg">EduBuzz</span>
         </div>
       </SidebarHeader>
       <SidebarContent>
